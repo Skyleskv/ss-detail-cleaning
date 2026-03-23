@@ -18,7 +18,7 @@ export default function SSDetailCleaningLandingPage() {
               </p>
               <div className="mt-8 flex flex-col gap-4 sm:flex-row">
                 <a
-                  href="#quote"
+                  href="https://tally.so/r/ODL1AM"
                   className="rounded-2xl bg-neutral-900 px-6 py-3 text-center font-semibold text-white shadow-sm transition hover:opacity-90"
                 >
                   Get a Free Quote
@@ -43,40 +43,16 @@ export default function SSDetailCleaningLandingPage() {
                 <p className="mt-2 text-sm text-neutral-600">
                   Fill out your info and we’ll reach out with pricing and availability.
                 </p>
-                <form id="quote" className="mt-6 space-y-4">
-                  <input
-                    type="text"
-                    placeholder="Full Name"
-                    className="w-full rounded-2xl border px-4 py-3 outline-none ring-0 transition focus:border-neutral-900"
+                <div id="quote" className="mt-6">
+                  <iframe
+                    src="https://tally.so/r/ODL1AM"
+                    width="100%"
+                    height="520"
+                    frameBorder="0"
+                    title="Quote Form"
+                    className="w-full rounded-2xl"
                   />
-                  <input
-                    type="tel"
-                    placeholder="Phone Number"
-                    className="w-full rounded-2xl border px-4 py-3 outline-none transition focus:border-neutral-900"
-                  />
-                  <input
-                    type="text"
-                    placeholder="City / Area"
-                    className="w-full rounded-2xl border px-4 py-3 outline-none transition focus:border-neutral-900"
-                  />
-                  <select className="w-full rounded-2xl border bg-white px-4 py-3 outline-none transition focus:border-neutral-900">
-                    <option>Choose a Service</option>
-                    <option>Car Detailing</option>
-                    <option>House Cleaning</option>
-                    <option>Both</option>
-                  </select>
-                  <textarea
-                    placeholder="Tell us what you need"
-                    rows={4}
-                    className="w-full rounded-2xl border px-4 py-3 outline-none transition focus:border-neutral-900"
-                  />
-                  <button
-                    type="submit"
-                    className="w-full rounded-2xl bg-neutral-900 px-6 py-3 font-semibold text-white transition hover:opacity-90"
-                  >
-                    Submit Request
-                  </button>
-                </form>
+                </div>
               </div>
             </div>
           </div>
@@ -174,4 +150,3 @@ export default function SSDetailCleaningLandingPage() {
     </div>
   );
 }
-
